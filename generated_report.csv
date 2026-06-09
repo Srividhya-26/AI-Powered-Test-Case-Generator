@@ -1,0 +1,11 @@
+requirement,actor,action,condition,outcome,bdd
+"If a service crashes, then it should restart within 10 seconds.",it,restart,a service crashes,then it should restart within 10 seconds.,"
+Feature: Requirement Validation
+
+Scenario: Execute requirement
+
+Given the system is operational
+When the user performs the required action
+Then the system should satisfy:
+If a service crashes, then it should restart within 10 seconds.
+"
